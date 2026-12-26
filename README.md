@@ -3,7 +3,7 @@
 
 An interactive Excel dashboard analysing coffee shop sales from January to June across three store locations: Astoria, Hell's Kitchen and Lower Manhattan.
 
-![Dashboard preview]()
+![Dashboard preview](https://github.com/himanshi913/coffee-shop-sales-dashboard/blob/main/Coffee-Shop-Sales-Dashboard.png)
 
 ## Objective
 
